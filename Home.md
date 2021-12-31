@@ -1,0 +1,1 @@
+Welcome to the Stop-the-Progressbar wiki! This wiki shows the release plan for this software and what is used to make it. Check out the pages for more info. If you would like to try my software, it is in the "Code" section of this repository.
